@@ -1,5 +1,5 @@
-<!-- Draf README repo untuk proyek L146 (Kalku) — PERSIAPAN L151.
-     Sumber: exercises/L146 (kalku/kalku.py, test_kalku.py). -->
+
+     
 
 # Kalku — Interpreter Bahasa Pemrograman Mini
 
@@ -42,8 +42,8 @@ python3 test_kalku.py
 
 ## Demo / kode
 
-- Demo: jalankan salah satu dari lima program di `kalku/contoh/`.
-- Kode: <tautan repo GitHub — placeholder, isi setelah repo dibuat>
+- Demo: berjalan lokal — `python3 kalku.py contoh/01_fibonacci.kalku` (lihat Cara menjalankan)
+- Kode: https://github.com/gaeloro/kalku
 
 ## Catatan pengerjaan
 
