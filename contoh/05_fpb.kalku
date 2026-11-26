@@ -1,0 +1,12 @@
+# FPB dengan algoritma Euclid (loop + modulo)
+fungsi fpb(a, b) {
+    selama b != 0 {
+        buat sisa = a % b
+        a = b
+        b = sisa
+    }
+    hasil a
+}
+cetak fpb(48, 36)
+cetak fpb(17, 5)
+cetak fpb(100, 75)

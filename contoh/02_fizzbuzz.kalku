@@ -1,0 +1,18 @@
+# FizzBuzz 1..15 dalam Kalku
+buat i = 1
+selama i <= 15 {
+    jika i % 15 == 0 {
+        cetak "FizzBuzz"
+    } lain {
+        jika i % 3 == 0 {
+            cetak "Fizz"
+        } lain {
+            jika i % 5 == 0 {
+                cetak "Buzz"
+            } lain {
+                cetak i
+            }
+        }
+    }
+    i = i + 1
+}

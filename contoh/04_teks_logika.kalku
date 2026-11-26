@@ -1,0 +1,17 @@
+# Teks, logika, dan lingkup fungsi
+fungsi sapa(nama, formal) {
+    jika formal dan bukan nama == "" {
+        hasil "Selamat pagi, Bapak/Ibu " + nama
+    }
+    hasil "Halo, " + nama + "!"
+}
+cetak sapa("Budi", benar)
+cetak sapa("Sari", salah)
+buat batas = 3
+buat hitung = 0
+selama hitung < batas atau hitung == 99 {
+    hitung = hitung + 1
+}
+cetak hitung
+cetak 2 + 3 * 4
+cetak (2 + 3) * 4

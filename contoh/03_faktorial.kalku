@@ -1,0 +1,13 @@
+# Faktorial iteratif + rekursif
+fungsi faktorial(n) {
+    buat hasilkali = 1
+    buat i = 2
+    selama i <= n {
+        hasilkali = hasilkali * i
+        i = i + 1
+    }
+    hasil hasilkali
+}
+cetak faktorial(5)
+cetak faktorial(0)
+cetak faktorial(7)

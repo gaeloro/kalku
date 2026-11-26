@@ -1,0 +1,12 @@
+# Fibonacci rekursif dalam Kalku
+fungsi fib(n) {
+    jika n < 2 {
+        hasil n
+    }
+    hasil fib(n - 1) + fib(n - 2)
+}
+buat i = 0
+selama i < 10 {
+    cetak fib(i)
+    i = i + 1
+}
